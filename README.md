@@ -36,7 +36,7 @@ Scene A is the preset's main sound. B, C and D take it somewhere else: add an ec
 
 ### With a groovebox
 
-The input is **mono**; the headphone output is **stereo**, and nearly every preset is wide. From a stereo source such as an OP-1, use a cable that sums left and right to mono, or send one side. Start with the source at about half volume.
+The input is **mono**; the headphone output is **stereo**, and nearly every preset is wide. From a stereo source such as an OP-1, use an adapter made to sum left and right to mono, or send one side. Start with the source at about half volume.
 
 The presets follow MIDI clock when the pedal receives one, and otherwise run at their own tempo.
 
