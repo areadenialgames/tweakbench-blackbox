@@ -1,0 +1,4765 @@
+[
+ {
+  "name": "FIRST LIGHT",
+  "bpm": 120,
+  "note": "Shimmer over everything. B adds a pump, C grit, D gates the glow.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 55,
+     "RATE": 30,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 45,
+     "LEVEL": 62
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Cloud",
+    "values": {
+     "SIZE": 78,
+     "DECAY": 66,
+     "TONE": 72,
+     "LOWS": 45,
+     "HIGHS": 55,
+     "BUILD": 0,
+     "BALANCE": 70,
+     "DIFFUSE": 70,
+     "PREDELAY": 45,
+     "MOD": 40,
+     "MOD RATE": 50,
+     "SHIMMER": 46,
+     "PITCH A": 4,
+     "PITCH B": 3,
+     "A/B": 35,
+     "WIDTH": 100,
+     "FREEZE": 0,
+     "MIX": 58,
+     "LEVEL": 75
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 1,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 88,
+     "XOVER": 100,
+     "SMOOTH": 45,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 60,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 5,
+     "CELLS": 7,
+     "SKIP": 3,
+     "VOLUME": 96,
+     "XOVER": 100,
+     "SMOOTH": 30,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 78,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 60,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TAPE HOLIDAY",
+  "bpm": 90,
+  "note": "Dub echo on worn tape. B opens the spring, C sweeps, D throws it all in.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 38,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 62,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Maelcum",
+    "values": {
+     "SYNC": 4,
+     "TIME": 50,
+     "MODE": 2,
+     "FEEDBACK": 58,
+     "MIX": 46,
+     "WOW": 42,
+     "AGE": 1,
+     "HISS": 4,
+     "SPRING": 0,
+     "LEVEL": 54
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 12,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 40,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 9,
+     "FILTER": 22,
+     "CUTOFF": 88,
+     "RESO": 30,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 84,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 55,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Baster",
+    "values": {
+     "DRIP": 46,
+     "LEVEL": 49
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 34,
+     "LEVEL": 52
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "SLOW TIDE",
+  "bpm": 100,
+  "note": "The rig breathing over two bars. B grinds it, C sifts it, D lets the waves in.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Rig",
+    "values": {
+     "SLOT 1": 2,
+     "SLOT 2": 3,
+     "SLOT 3": 4,
+     "SLOT 4": 0,
+     "SLOT 5": 0,
+     "GRIT": 22,
+     "CUTOFF": 52,
+     "RESO": 38,
+     "FILTER TYPE": 0,
+     "ECHO SYNC": 4,
+     "TIME": 52,
+     "REPEATS": 52,
+     "ECHO TONE": 58,
+     "ECHO WIDTH": 90,
+     "PING PONG": 1,
+     "ECHO MIX": 42,
+     "REV MIX": 42,
+     "DECAY": 66,
+     "SIZE": 78,
+     "REV TONE": 52,
+     "REV MOD": 55,
+     "PREDELAY": 10,
+     "MODE": 5,
+     "BLOOM MIX": 40,
+     "BLOOM DEPTH": 45,
+     "BLOOM RATE": 40,
+     "BLOOM MODE": 0,
+     "LFO SYNC": 6,
+     "LFO RATE": 35,
+     "LFO SHAPE": 0,
+     "PICK SENS": 55,
+     "RELEASE": 45,
+     "SOURCE 1": 4,
+     "TARGET 1": 2,
+     "AMOUNT 1": 66,
+     "SOURCE 2": 1,
+     "TARGET 2": 2,
+     "AMOUNT 2": 64,
+     "SOURCE 3": 1,
+     "TARGET 3": 8,
+     "AMOUNT 3": 36,
+     "SOURCE 4": 3,
+     "TARGET 4": 14,
+     "AMOUNT 4": 70,
+     "SOURCE 5": 0,
+     "TARGET 5": 0,
+     "AMOUNT 5": 50,
+     "SOURCE 6": 0,
+     "TARGET 6": 0,
+     "AMOUNT 6": 50,
+     "STEP RATE": 2,
+     "STEP COUNT": 15,
+     "STEP GLIDE": 2,
+     "STEP 1": 30,
+     "STEP 2": 15,
+     "STEP 3": 8,
+     "STEP 4": 22,
+     "STEP 5": 26,
+     "STEP 6": 15,
+     "STEP 7": 4,
+     "STEP 8": 18,
+     "STEP 9": 30,
+     "STEP 10": 12,
+     "STEP 11": 20,
+     "STEP 12": 15,
+     "STEP 13": 26,
+     "STEP 14": 8,
+     "STEP 15": 22,
+     "STEP 16": 0,
+     "INPUT": 50,
+     "LEVEL": 60,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 13,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 60,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 88,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 54,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 66,
+     "LEVEL": 62
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "name": "CHOP SHOP",
+  "bpm": 120,
+  "note": "A sixteen-step filter that turns anything into a riff. B echoes, C chops, D flies away.",
+  "slots": [
+   {
+    "effect": "Breakdown",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 1,
+     "GATE 3": 1,
+     "GATE 4": 1,
+     "GATE 5": 1,
+     "GATE 6": 0,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 0,
+     "GATE 11": 1,
+     "GATE 12": 1,
+     "GATE 13": 1,
+     "GATE 14": 1,
+     "GATE 15": 0,
+     "GATE 16": 1,
+     "CUT 1": 50,
+     "CUT 2": 30,
+     "CUT 3": 42,
+     "CUT 4": 24,
+     "CUT 5": 56,
+     "CUT 6": 20,
+     "CUT 7": 36,
+     "CUT 8": 46,
+     "CUT 9": 30,
+     "CUT 10": 58,
+     "CUT 11": 22,
+     "CUT 12": 40,
+     "CUT 13": 52,
+     "CUT 14": 26,
+     "CUT 15": 44,
+     "CUT 16": 60,
+     "RES 1": 7,
+     "RES 2": 4,
+     "RES 3": 8,
+     "RES 4": 5,
+     "RES 5": 9,
+     "RES 6": 4,
+     "RES 7": 7,
+     "RES 8": 9,
+     "RES 9": 5,
+     "RES 10": 10,
+     "RES 11": 4,
+     "RES 12": 8,
+     "RES 13": 9,
+     "RES 14": 5,
+     "RES 15": 8,
+     "RES 16": 11,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 0,
+     "GLIDE": 22,
+     "MIX": 100,
+     "LEVEL": 48,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Mincer",
+    "values": {
+     "CHOP": 66,
+     "LEVEL": 62,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 62,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 36,
+     "LEVEL": 64
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 40,
+     "LEVEL": 46
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 60,
+     "RATE": 50,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 60,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "GLASS ORCHARD",
+  "bpm": 110,
+  "note": "Four taps climbing an octave each time round. B warps, C bites, D chimes.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Taps",
+    "values": {
+     "SYNC": 3,
+     "TIME": 50,
+     "TAPS": 3,
+     "SPACING": 62,
+     "RAMP": 34,
+     "SCATTER": 80,
+     "FEEDBACK": 62,
+     "CROSS": 70,
+     "ANALOG": 30,
+     "REVERSE": 0,
+     "LOW CUT": 42,
+     "HIGH CUT": 78,
+     "LOOP FX": 3,
+     "FX AMT": 72,
+     "MIX": 58,
+     "LEVEL": 49
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 66,
+     "LEVEL": 51
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 52,
+     "LEVEL": 46
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "PUMP ROOM",
+  "bpm": 124,
+  "note": "Instant sidechain. B adds air, C adds echo and heat, D turns the pump into a gate.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 48,
+     "LEVEL": 43
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 46,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 30,
+     "LEVEL": 52
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 94,
+     "XOVER": 100,
+     "SMOOTH": 35,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 36,
+     "CUTOFF": 92,
+     "RESO": 22,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 60,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 6,
+     "CELLS": 7,
+     "SKIP": 1,
+     "VOLUME": 98,
+     "XOVER": 100,
+     "SMOOTH": 18,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 69,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 42,
+     "LEVEL": 62
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 44,
+     "LEVEL": 65
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ICE PALACE",
+  "bpm": 100,
+  "note": "Grains freeze behind every note. B melts, C cracks, D blinks.",
+  "slots": [
+   {
+    "effect": "Icebox",
+    "values": {
+     "FROST": 60,
+     "LEVEL": 51
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 40,
+     "LEVEL": 57
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 44
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 42,
+     "LEVEL": 44
+    },
+    "scenes": [
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 15,
+     "SKIP": 3,
+     "VOLUME": 90,
+     "XOVER": 100,
+     "SMOOTH": 26,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 84,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 63,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 11,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 60,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 90,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 54,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "name": "GHOST CHOIR",
+  "bpm": 90,
+  "note": "Your playing sings vowels into a cathedral. B changes the vowel, C whispers, D stutters.",
+  "slots": [
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 7,
+     "CUTOFF": 48,
+     "RESO": 52,
+     "MORPH": 28,
+     "SPREAD": 10,
+     "ENV": 78,
+     "ATTACK": 26,
+     "RELEASE": 62,
+     "MIX": 82,
+     "LEVEL": 76
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 7,
+     "CUTOFF": 60,
+     "RESO": 62,
+     "MORPH": 72,
+     "SPREAD": 10,
+     "ENV": 26,
+     "ATTACK": 30,
+     "RELEASE": 58,
+     "MIX": 86,
+     "LEVEL": 74
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 8,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 86,
+     "XOVER": 100,
+     "SMOOTH": 30,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 58,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Revenant",
+    "values": {
+     "MIX": 48,
+     "DECAY": 76,
+     "SIZE": 82,
+     "PREDELAY": 24,
+     "TONE": 62,
+     "MOD": 52,
+     "MODE": 4,
+     "LEVEL": 72
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ROBOT LUNCH",
+  "bpm": 110,
+  "note": "A saw synth tracks you and the filter gate dances. B echoes, C goes low, D all of it.",
+  "slots": [
+   {
+    "effect": "Grumblebum",
+    "values": {
+     "TRACK": 0,
+     "SNAP": 0,
+     "WAVE": 1,
+     "OCTAVE": 2,
+     "SENS": 52,
+     "PRE TYPE": 0,
+     "PRE CUT": 75,
+     "PRE RES": 10,
+     "POST TYPE": 0,
+     "POST CUT": 66,
+     "POST RES": 42,
+     "ATTACK": 4,
+     "DECAY": 52,
+     "SUSTAIN": 62,
+     "RELEASE": 40,
+     "MIX": 66,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Grumblebum",
+    "values": {
+     "TRACK": 0,
+     "SNAP": 0,
+     "WAVE": 3,
+     "OCTAVE": 1,
+     "SENS": 52,
+     "PRE TYPE": 0,
+     "PRE CUT": 75,
+     "PRE RES": 10,
+     "POST TYPE": 0,
+     "POST CUT": 54,
+     "POST RES": 48,
+     "ATTACK": 3,
+     "DECAY": 46,
+     "SUSTAIN": 55,
+     "RELEASE": 36,
+     "MIX": 74,
+     "LEVEL": 35
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Cairo",
+    "values": {
+     "SPEED": 3,
+     "ATTACK": 6,
+     "DECAY": 42,
+     "SUSTAIN": 26,
+     "RELEASE": 32,
+     "CUTOFF": 64,
+     "RESO": 38,
+     "FILTER": 78,
+     "DRIVE": 26,
+     "SHAPE": 50,
+     "LIMIT": 100,
+     "MIX": 86,
+     "LEVEL": 98,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 48,
+     "LEVEL": 58
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 36,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HOLD THE DOOR",
+  "bpm": 100,
+  "note": "Hold the right footswitch to freeze the moment, then play over it. B swirls, C crushes, D pulses.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 30,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Hold",
+    "values": {
+     "FREEZE": 0,
+     "FOOT": 1,
+     "LENGTH": 66,
+     "DENSITY": 78,
+     "GRAIN": 80,
+     "SPRAY": 62,
+     "REVERSE": 0,
+     "PITCH": 24,
+     "SPREAD": 92,
+     "DRY": 86,
+     "MIX": 86,
+     "LEVEL": 36
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 68,
+     "LEVEL": 50
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 45
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 88,
+     "XOVER": 100,
+     "SMOOTH": 40,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 74,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 66,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "COLD STORAGE",
+  "bpm": 90,
+  "note": "A huge dark hall. B adds a slow chorus, C skims the top, D holds its breath.",
+  "slots": [
+   {
+    "effect": "Skimmer",
+    "values": {
+     "SKIM": 68,
+     "LEVEL": 63
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 60,
+     "RATE": 24,
+     "FEEDBACK": 0,
+     "DRIFT": 55,
+     "WIDTH": 100,
+     "MIX": 55,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Revenant",
+    "values": {
+     "MIX": 52,
+     "DECAY": 82,
+     "SIZE": 90,
+     "PREDELAY": 30,
+     "TONE": 42,
+     "MOD": 60,
+     "MODE": 5,
+     "LEVEL": 73
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 11,
+     "SHAPE": 10,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 96,
+     "XOVER": 100,
+     "SMOOTH": 50,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 82,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "SPRING CLEAN",
+  "bpm": 110,
+  "note": "A real splashy spring. B drives it, C twists the repeats, D bounces off the walls.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 52,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 44,
+     "LEVEL": 44
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Corkscrew",
+    "values": {
+     "TWIST": 44,
+     "LEVEL": 48
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Baster",
+    "values": {
+     "DRIP": 58,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 50,
+     "LEVEL": 58
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HALF ASLEEP",
+  "bpm": 80,
+  "note": "Pads rise out of whatever you play. B rounds it off, C opens up, D drifts.",
+  "slots": [
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 1,
+     "CUTOFF": 52,
+     "RESO": 26,
+     "MORPH": 50,
+     "SPREAD": 10,
+     "ENV": 62,
+     "ATTACK": 30,
+     "RELEASE": 66,
+     "MIX": 100,
+     "LEVEL": 44
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Proofer",
+    "values": {
+     "RISE": 84,
+     "LEVEL": 64
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 14,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 60,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 9,
+     "FILTER": 34,
+     "CUTOFF": 86,
+     "RESO": 24,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 92,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 56,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "WOBBLE BOARD",
+  "bpm": 140,
+  "note": "Filter wobble locked to tempo. B goes triplet, C bites harder, D breaks up the bar.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 58,
+     "LEVEL": 40
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 26,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 9,
+     "FILTER": 10,
+     "CUTOFF": 78,
+     "RESO": 62,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 57,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 4,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 20,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 8,
+     "CUTOFF": 80,
+     "RESO": 60,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 57,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 15,
+     "SKIP": 3,
+     "VOLUME": 92,
+     "XOVER": 100,
+     "SMOOTH": 16,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 3,
+     "FILTER": 16,
+     "CUTOFF": 84,
+     "RESO": 56,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 65,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 42,
+     "LEVEL": 50
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 36,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 30,
+     "LEVEL": 60
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "DOUBLE DUTCH",
+  "bpm": 120,
+  "note": "Sixteen little delays take turns. B filters the pattern, C grinds it, D pumps.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Mashup",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 0,
+     "GATE 3": 0,
+     "GATE 4": 1,
+     "GATE 5": 0,
+     "GATE 6": 0,
+     "GATE 7": 1,
+     "GATE 8": 0,
+     "GATE 9": 0,
+     "GATE 10": 1,
+     "GATE 11": 0,
+     "GATE 12": 1,
+     "GATE 13": 0,
+     "GATE 14": 0,
+     "GATE 15": 1,
+     "GATE 16": 1,
+     "TIME 1": 8,
+     "TIME 2": 16,
+     "TIME 3": 12,
+     "TIME 4": 24,
+     "TIME 5": 8,
+     "TIME 6": 32,
+     "TIME 7": 16,
+     "TIME 8": 20,
+     "TIME 9": 40,
+     "TIME 10": 12,
+     "TIME 11": 24,
+     "TIME 12": 16,
+     "TIME 13": 8,
+     "TIME 14": 28,
+     "TIME 15": 20,
+     "TIME 16": 48,
+     "FB 1": 9,
+     "FB 2": 6,
+     "FB 3": 8,
+     "FB 4": 10,
+     "FB 5": 7,
+     "FB 6": 11,
+     "FB 7": 8,
+     "FB 8": 9,
+     "FB 9": 12,
+     "FB 10": 7,
+     "FB 11": 9,
+     "FB 12": 8,
+     "FB 13": 10,
+     "FB 14": 11,
+     "FB 15": 9,
+     "FB 16": 12,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 3,
+     "MIX": 52,
+     "LEVEL": 60,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Breakdown",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 1,
+     "GATE 3": 1,
+     "GATE 4": 1,
+     "GATE 5": 1,
+     "GATE 6": 0,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 1,
+     "GATE 11": 1,
+     "GATE 12": 1,
+     "GATE 13": 1,
+     "GATE 14": 0,
+     "GATE 15": 1,
+     "GATE 16": 1,
+     "CUT 1": 56,
+     "CUT 2": 34,
+     "CUT 3": 46,
+     "CUT 4": 26,
+     "CUT 5": 60,
+     "CUT 6": 30,
+     "CUT 7": 42,
+     "CUT 8": 22,
+     "CUT 9": 52,
+     "CUT 10": 36,
+     "CUT 11": 58,
+     "CUT 12": 28,
+     "CUT 13": 48,
+     "CUT 14": 24,
+     "CUT 15": 40,
+     "CUT 16": 62,
+     "RES 1": 8,
+     "RES 2": 4,
+     "RES 3": 7,
+     "RES 4": 4,
+     "RES 5": 9,
+     "RES 6": 5,
+     "RES 7": 7,
+     "RES 8": 4,
+     "RES 9": 8,
+     "RES 10": 5,
+     "RES 11": 9,
+     "RES 12": 4,
+     "RES 13": 8,
+     "RES 14": 4,
+     "RES 15": 7,
+     "RES 16": 10,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 0,
+     "GLIDE": 24,
+     "MIX": 100,
+     "LEVEL": 48,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 46,
+     "RATE": 34,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 44,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 88,
+     "XOVER": 100,
+     "SMOOTH": 34,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 55,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "STAIRCASE",
+  "bpm": 110,
+  "note": "One note becomes an arpeggio. B follows with a filter, C crunches, D pulses.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Sideslip",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 1,
+     "GATE 3": 1,
+     "GATE 4": 1,
+     "GATE 5": 1,
+     "GATE 6": 1,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 1,
+     "GATE 11": 1,
+     "GATE 12": 1,
+     "GATE 13": 1,
+     "GATE 14": 1,
+     "GATE 15": 1,
+     "GATE 16": 1,
+     "PITCH 1": 24,
+     "PITCH 2": 31,
+     "PITCH 3": 36,
+     "PITCH 4": 43,
+     "PITCH 5": 36,
+     "PITCH 6": 31,
+     "PITCH 7": 24,
+     "PITCH 8": 19,
+     "PITCH 9": 24,
+     "PITCH 10": 31,
+     "PITCH 11": 36,
+     "PITCH 12": 40,
+     "PITCH 13": 36,
+     "PITCH 14": 31,
+     "PITCH 15": 28,
+     "PITCH 16": 19,
+     "SIZE 1": 7,
+     "SIZE 2": 7,
+     "SIZE 3": 7,
+     "SIZE 4": 7,
+     "SIZE 5": 7,
+     "SIZE 6": 7,
+     "SIZE 7": 7,
+     "SIZE 8": 7,
+     "SIZE 9": 7,
+     "SIZE 10": 7,
+     "SIZE 11": 7,
+     "SIZE 12": 7,
+     "SIZE 13": 7,
+     "SIZE 14": 7,
+     "SIZE 15": 7,
+     "SIZE 16": 7,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 1,
+     "MIX": 66,
+     "LEVEL": 66,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Cairo",
+    "values": {
+     "SPEED": 5,
+     "ATTACK": 6,
+     "DECAY": 48,
+     "SUSTAIN": 30,
+     "RELEASE": 36,
+     "CUTOFF": 66,
+     "RESO": 44,
+     "FILTER": 80,
+     "DRIVE": 18,
+     "SHAPE": 50,
+     "LIMIT": 100,
+     "MIX": 84,
+     "LEVEL": 93,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 44,
+     "RATE": 32,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 44,
+     "LEVEL": 62
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 1,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 84,
+     "XOVER": 100,
+     "SMOOTH": 40,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 58,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TWISTER",
+  "bpm": 120,
+  "note": "Repeats that spiral down the drain. B opens the room, C stirs, D doubles back.",
+  "slots": [
+   {
+    "effect": "Corkscrew",
+    "values": {
+     "TWIST": 74,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 46,
+     "LEVEL": 63
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 52,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 50,
+     "LEVEL": 52
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 36,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "BIT PARTY",
+  "bpm": 128,
+  "note": "Eight-bit bounce. B steps the filter, C falls apart, D rides the echo.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 58,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Pickler",
+    "values": {
+     "BRINE": 62,
+     "LEVEL": 45
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Breakdown",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 0,
+     "GATE 3": 1,
+     "GATE 4": 0,
+     "GATE 5": 1,
+     "GATE 6": 0,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 0,
+     "GATE 11": 1,
+     "GATE 12": 0,
+     "GATE 13": 1,
+     "GATE 14": 1,
+     "GATE 15": 1,
+     "GATE 16": 0,
+     "CUT 1": 60,
+     "CUT 2": 30,
+     "CUT 3": 48,
+     "CUT 4": 20,
+     "CUT 5": 56,
+     "CUT 6": 28,
+     "CUT 7": 40,
+     "CUT 8": 52,
+     "CUT 9": 62,
+     "CUT 10": 24,
+     "CUT 11": 46,
+     "CUT 12": 18,
+     "CUT 13": 58,
+     "CUT 14": 34,
+     "CUT 15": 50,
+     "CUT 16": 60,
+     "RES 1": 8,
+     "RES 2": 3,
+     "RES 3": 7,
+     "RES 4": 3,
+     "RES 5": 9,
+     "RES 6": 4,
+     "RES 7": 6,
+     "RES 8": 8,
+     "RES 9": 9,
+     "RES 10": 3,
+     "RES 11": 7,
+     "RES 12": 3,
+     "RES 13": 8,
+     "RES 14": 5,
+     "RES 15": 7,
+     "RES 16": 10,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 0,
+     "GLIDE": 10,
+     "MIX": 100,
+     "LEVEL": 48,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 40,
+     "RATE": 40,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 40,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 7,
+     "SKIP": 3,
+     "VOLUME": 94,
+     "XOVER": 100,
+     "SMOOTH": 16,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 84,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 61,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 58,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 34,
+     "LEVEL": 61
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 56,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "WARM PUDDING",
+  "bpm": 100,
+  "note": "Clouds of grains an octave up. B sifts, C crumbles, D does both.",
+  "slots": [
+   {
+    "effect": "Pudding",
+    "values": {
+     "PITCH": 36,
+     "PITCH RAND": 6,
+     "WINDOW": 2,
+     "RATE": 3,
+     "RATE RAND": 30,
+     "SIZE": 8,
+     "SIZE RAND": 40,
+     "FEEDBACK": 58,
+     "TIME": 9,
+     "MIX": 50,
+     "LEVEL": 71
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 58,
+     "LEVEL": 58
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 34,
+     "LEVEL": 53
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "LAST TUESDAY",
+  "bpm": 90,
+  "note": "Every echo plays backwards. B softens it, C crushes it, D squeezes.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Taps",
+    "values": {
+     "SYNC": 7,
+     "TIME": 50,
+     "TAPS": 1,
+     "SPACING": 50,
+     "RAMP": 50,
+     "SCATTER": 88,
+     "FEEDBACK": 56,
+     "CROSS": 80,
+     "ANALOG": 40,
+     "REVERSE": 2,
+     "LOW CUT": 30,
+     "HIGH CUT": 68,
+     "LOOP FX": 1,
+     "FX AMT": 60,
+     "MIX": 60,
+     "LEVEL": 49
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 64,
+     "LEVEL": 51
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kneader",
+    "values": {
+     "KNEAD": 56,
+     "LEVEL": 60,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HIT PARADE",
+  "bpm": 120,
+  "note": "Every hit kicks the filter open and throws an echo. B grinds, C pumps, D widens.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Rig",
+    "values": {
+     "SLOT 1": 2,
+     "SLOT 2": 3,
+     "SLOT 3": 4,
+     "SLOT 4": 0,
+     "SLOT 5": 0,
+     "GRIT": 22,
+     "CUTOFF": 34,
+     "RESO": 56,
+     "FILTER TYPE": 0,
+     "ECHO SYNC": 3,
+     "TIME": 52,
+     "REPEATS": 56,
+     "ECHO TONE": 66,
+     "ECHO WIDTH": 100,
+     "PING PONG": 1,
+     "ECHO MIX": 16,
+     "REV MIX": 22,
+     "DECAY": 48,
+     "SIZE": 60,
+     "REV TONE": 55,
+     "REV MOD": 30,
+     "PREDELAY": 10,
+     "MODE": 1,
+     "BLOOM MIX": 40,
+     "BLOOM DEPTH": 45,
+     "BLOOM RATE": 40,
+     "BLOOM MODE": 0,
+     "LFO SYNC": 0,
+     "LFO RATE": 35,
+     "LFO SHAPE": 0,
+     "PICK SENS": 70,
+     "RELEASE": 36,
+     "SOURCE 1": 2,
+     "TARGET 1": 2,
+     "AMOUNT 1": 84,
+     "SOURCE 2": 2,
+     "TARGET 2": 7,
+     "AMOUNT 2": 80,
+     "SOURCE 3": 3,
+     "TARGET 3": 3,
+     "AMOUNT 3": 62,
+     "SOURCE 4": 6,
+     "TARGET 4": 2,
+     "AMOUNT 4": 60,
+     "SOURCE 5": 0,
+     "TARGET 5": 0,
+     "AMOUNT 5": 50,
+     "SOURCE 6": 0,
+     "TARGET 6": 0,
+     "AMOUNT 6": 50,
+     "STEP RATE": 2,
+     "STEP COUNT": 15,
+     "STEP GLIDE": 2,
+     "STEP 1": 30,
+     "STEP 2": 15,
+     "STEP 3": 8,
+     "STEP 4": 22,
+     "STEP 5": 26,
+     "STEP 6": 15,
+     "STEP 7": 4,
+     "STEP 8": 18,
+     "STEP 9": 30,
+     "STEP 10": 12,
+     "STEP 11": 20,
+     "STEP 12": 15,
+     "STEP 13": 26,
+     "STEP 14": 8,
+     "STEP 15": 22,
+     "STEP 16": 0,
+     "INPUT": 50,
+     "LEVEL": 55,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 90,
+     "XOVER": 100,
+     "SMOOTH": 34,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 58,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 46,
+     "LEVEL": 54
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "STEPPING STONES",
+  "bpm": 110,
+  "note": "The step lane plays the filter and the echo answers. B crushes, C gates, D sways.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Rig",
+    "values": {
+     "SLOT 1": 2,
+     "SLOT 2": 3,
+     "SLOT 3": 4,
+     "SLOT 4": 0,
+     "SLOT 5": 0,
+     "GRIT": 22,
+     "CUTOFF": 48,
+     "RESO": 60,
+     "FILTER TYPE": 0,
+     "ECHO SYNC": 4,
+     "TIME": 52,
+     "REPEATS": 54,
+     "ECHO TONE": 60,
+     "ECHO WIDTH": 100,
+     "PING PONG": 1,
+     "ECHO MIX": 36,
+     "REV MIX": 26,
+     "DECAY": 52,
+     "SIZE": 60,
+     "REV TONE": 55,
+     "REV MOD": 30,
+     "PREDELAY": 10,
+     "MODE": 3,
+     "BLOOM MIX": 40,
+     "BLOOM DEPTH": 45,
+     "BLOOM RATE": 40,
+     "BLOOM MODE": 0,
+     "LFO SYNC": 0,
+     "LFO RATE": 35,
+     "LFO SHAPE": 0,
+     "PICK SENS": 55,
+     "RELEASE": 45,
+     "SOURCE 1": 7,
+     "TARGET 1": 2,
+     "AMOUNT 1": 78,
+     "SOURCE 2": 7,
+     "TARGET 2": 14,
+     "AMOUNT 2": 70,
+     "SOURCE 3": 1,
+     "TARGET 3": 2,
+     "AMOUNT 3": 60,
+     "SOURCE 4": 0,
+     "TARGET 4": 0,
+     "AMOUNT 4": 50,
+     "SOURCE 5": 0,
+     "TARGET 5": 0,
+     "AMOUNT 5": 50,
+     "SOURCE 6": 0,
+     "TARGET 6": 0,
+     "AMOUNT 6": 50,
+     "STEP RATE": 2,
+     "STEP COUNT": 15,
+     "STEP GLIDE": 2,
+     "STEP 1": 28,
+     "STEP 2": 12,
+     "STEP 3": 20,
+     "STEP 4": 6,
+     "STEP 5": 24,
+     "STEP 6": 15,
+     "STEP 7": 30,
+     "STEP 8": 10,
+     "STEP 9": 26,
+     "STEP 10": 8,
+     "STEP 11": 18,
+     "STEP 12": 22,
+     "STEP 13": 30,
+     "STEP 14": 4,
+     "STEP 15": 16,
+     "STEP 16": 12,
+     "INPUT": 50,
+     "LEVEL": 57,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 5,
+     "CELLS": 7,
+     "SKIP": 3,
+     "VOLUME": 94,
+     "XOVER": 100,
+     "SMOOTH": 20,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 56,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 44,
+     "LEVEL": 55
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "LOST SIGNAL",
+  "bpm": 90,
+  "note": "A radio drifting between stations. B breaks up, C tunes in, D spins the dial.",
+  "slots": [
+   {
+    "effect": "Rig",
+    "values": {
+     "SLOT 1": 1,
+     "SLOT 2": 2,
+     "SLOT 3": 3,
+     "SLOT 4": 4,
+     "SLOT 5": 0,
+     "GRIT": 30,
+     "CUTOFF": 46,
+     "RESO": 64,
+     "FILTER TYPE": 1,
+     "ECHO SYNC": 0,
+     "TIME": 58,
+     "REPEATS": 60,
+     "ECHO TONE": 40,
+     "ECHO WIDTH": 80,
+     "PING PONG": 0,
+     "ECHO MIX": 40,
+     "REV MIX": 30,
+     "DECAY": 60,
+     "SIZE": 60,
+     "REV TONE": 36,
+     "REV MOD": 30,
+     "PREDELAY": 10,
+     "MODE": 2,
+     "BLOOM MIX": 40,
+     "BLOOM DEPTH": 45,
+     "BLOOM RATE": 40,
+     "BLOOM MODE": 0,
+     "LFO SYNC": 0,
+     "LFO RATE": 34,
+     "LFO SHAPE": 3,
+     "PICK SENS": 55,
+     "RELEASE": 45,
+     "SOURCE 1": 4,
+     "TARGET 1": 2,
+     "AMOUNT 1": 68,
+     "SOURCE 2": 4,
+     "TARGET 2": 4,
+     "AMOUNT 2": 54,
+     "SOURCE 3": 3,
+     "TARGET 3": 1,
+     "AMOUNT 3": 62,
+     "SOURCE 4": 1,
+     "TARGET 4": 8,
+     "AMOUNT 4": 38,
+     "SOURCE 5": 0,
+     "TARGET 5": 0,
+     "AMOUNT 5": 50,
+     "SOURCE 6": 0,
+     "TARGET 6": 0,
+     "AMOUNT 6": 50,
+     "STEP RATE": 2,
+     "STEP COUNT": 15,
+     "STEP GLIDE": 2,
+     "STEP 1": 30,
+     "STEP 2": 15,
+     "STEP 3": 8,
+     "STEP 4": 22,
+     "STEP 5": 26,
+     "STEP 6": 15,
+     "STEP 7": 4,
+     "STEP 8": 18,
+     "STEP 9": 30,
+     "STEP 10": 12,
+     "STEP 11": 20,
+     "STEP 12": 15,
+     "STEP 13": 26,
+     "STEP 14": 8,
+     "STEP 15": 22,
+     "STEP 16": 0,
+     "INPUT": 50,
+     "LEVEL": 72,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Mincer",
+    "values": {
+     "CHOP": 70,
+     "LEVEL": 65,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 50,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 6,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 70,
+     "XOVER": 100,
+     "SMOOTH": 40,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 90,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 60,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 56,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "name": "CATHEDRAL CAR",
+  "bpm": 124,
+  "note": "A vast hall riding the kick. B heats up, C gates, D strips it to the bones.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 56,
+     "LEVEL": 41
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 56,
+     "LEVEL": 58
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Revenant",
+    "values": {
+     "MIX": 58,
+     "DECAY": 80,
+     "SIZE": 92,
+     "PREDELAY": 0,
+     "TONE": 66,
+     "MOD": 44,
+     "MODE": 4,
+     "LEVEL": 73
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 98,
+     "XOVER": 100,
+     "SMOOTH": 36,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 58,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 15,
+     "SKIP": 3,
+     "VOLUME": 98,
+     "XOVER": 100,
+     "SMOOTH": 18,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 59,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 42,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "COFFEE BREAK",
+  "bpm": 110,
+  "note": "Percolating repeats. B warms, C filters, D shuffles.",
+  "slots": [
+   {
+    "effect": "Percolator",
+    "values": {
+     "PERK": 74,
+     "LEVEL": 49,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 72,
+     "LEVEL": 36
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 6,
+     "CUTOFF": 60,
+     "RESO": 46,
+     "MORPH": 40,
+     "SPREAD": 10,
+     "ENV": 80,
+     "ATTACK": 12,
+     "RELEASE": 48,
+     "MIX": 100,
+     "LEVEL": 98
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 7,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 82,
+     "XOVER": 100,
+     "SMOOTH": 22,
+     "SWING": 40,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 65,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 40,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "FLIP BOOK",
+  "bpm": 120,
+  "note": "Phrases flip over in time. B stirs, C cuts, D pumps.",
+  "slots": [
+   {
+    "effect": "Spatula",
+    "values": {
+     "FLIP": 62,
+     "LEVEL": 44,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 54,
+     "LEVEL": 52
+    },
+    "scenes": [
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Mincer",
+    "values": {
+     "CHOP": 76,
+     "LEVEL": 64,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 8,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 90,
+     "XOVER": 100,
+     "SMOOTH": 34,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 54,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Baster",
+    "values": {
+     "DRIP": 40,
+     "LEVEL": 49
+    },
+    "scenes": [
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 42,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "name": "SAW MILL",
+  "bpm": 120,
+  "note": "A gated saw lead from any melody. B sprays echoes, C thins out, D goes wide.",
+  "slots": [
+   {
+    "effect": "Grumblebum",
+    "values": {
+     "TRACK": 0,
+     "SNAP": 0,
+     "WAVE": 1,
+     "OCTAVE": 2,
+     "SENS": 56,
+     "PRE TYPE": 0,
+     "PRE CUT": 75,
+     "PRE RES": 10,
+     "POST TYPE": 0,
+     "POST CUT": 72,
+     "POST RES": 34,
+     "ATTACK": 2,
+     "DECAY": 44,
+     "SUSTAIN": 50,
+     "RELEASE": 38,
+     "MIX": 80,
+     "LEVEL": 44
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 7,
+     "SKIP": 3,
+     "VOLUME": 92,
+     "XOVER": 100,
+     "SMOOTH": 18,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 57,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 60,
+     "LEVEL": 73
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 56,
+     "LEVEL": 58
+    },
+    "scenes": [
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 38,
+     "LEVEL": 62
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 62,
+     "RATE": 46,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 60,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "BASEMENT",
+  "bpm": 100,
+  "note": "A sub octave under the bass, tight and warm. B adds grip, C adds fuzz, D adds a room.",
+  "slots": [
+   {
+    "effect": "Grumblebum",
+    "values": {
+     "TRACK": 0,
+     "SNAP": 0,
+     "WAVE": 0,
+     "OCTAVE": 1,
+     "SENS": 48,
+     "PRE TYPE": 0,
+     "PRE CUT": 46,
+     "PRE RES": 10,
+     "POST TYPE": 0,
+     "POST CUT": 36,
+     "POST RES": 8,
+     "ATTACK": 6,
+     "DECAY": 60,
+     "SUSTAIN": 80,
+     "RELEASE": 40,
+     "MIX": 38,
+     "LEVEL": 49
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 46,
+     "LEVEL": 42
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 26,
+     "LEVEL": 52
+    },
+    "scenes": [
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Kneader",
+    "values": {
+     "KNEAD": 66,
+     "LEVEL": 60,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 32,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 46,
+     "LEVEL": 49
+    },
+    "scenes": [
+     false,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "MAKE IT NICE",
+  "bpm": 120,
+  "note": "Leave it on. Glue, width and a little air. B wider, C warmer, D closer.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 26,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 46,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 34,
+     "LEVEL": 46
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 40,
+     "RATE": 26,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 36,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 36,
+     "LEVEL": 61
+    },
+    "scenes": [
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 26,
+     "LEVEL": 60
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TIN CAN ALLEY",
+  "bpm": 110,
+  "note": "Small speaker, big attitude. B splashes, C rattles, D rings down the line.",
+  "slots": [
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 34,
+     "LEVEL": 52
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Strainer",
+    "values": {
+     "SIFT": 72,
+     "LEVEL": 71
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 36,
+     "LEVEL": 50
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 56,
+     "LEVEL": 41
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Baster",
+    "values": {
+     "DRIP": 52,
+     "LEVEL": 48
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Mincer",
+    "values": {
+     "CHOP": 50,
+     "LEVEL": 58,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Corkscrew",
+    "values": {
+     "TWIST": 46,
+     "LEVEL": 48
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "YOINK",
+  "bpm": 110,
+  "note": "Hold the right footswitch to sample, let go to loop. B pulses it, C filters, D wrecks it.",
+  "slots": [
+   {
+    "effect": "Yoink",
+    "values": {
+     "RECORD": 0,
+     "FOOT": 1,
+     "PITCH": 24,
+     "CRUSH": 0,
+     "START": 0,
+     "END": 100,
+     "POINT": 0,
+     "REVERSE": 0,
+     "LOOP": 1,
+     "MONITOR": 1,
+     "DELAY": 34,
+     "FEEDBACK": 34,
+     "MIX": 62,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 0,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 86,
+     "XOVER": 100,
+     "SMOOTH": 28,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 56,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Cairo",
+    "values": {
+     "SPEED": 3,
+     "ATTACK": 6,
+     "DECAY": 40,
+     "SUSTAIN": 34,
+     "RELEASE": 30,
+     "CUTOFF": 66,
+     "RESO": 40,
+     "FILTER": 80,
+     "DRIVE": 20,
+     "SHAPE": 50,
+     "LIMIT": 100,
+     "MIX": 88,
+     "LEVEL": 89,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 30,
+     "LEVEL": 54
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "OCTAVE DOWN HERE",
+  "bpm": 90,
+  "note": "Sample with the right footswitch, hear it back an octave low. B swims, C grinds, D gates.",
+  "slots": [
+   {
+    "effect": "Yoink",
+    "values": {
+     "RECORD": 0,
+     "FOOT": 1,
+     "PITCH": 12,
+     "CRUSH": 14,
+     "START": 0,
+     "END": 100,
+     "POINT": 0,
+     "REVERSE": 0,
+     "LOOP": 1,
+     "MONITOR": 1,
+     "DELAY": 46,
+     "FEEDBACK": 44,
+     "MIX": 66,
+     "LEVEL": 64
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 46,
+     "LEVEL": 43
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 28,
+     "LEVEL": 54
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 64,
+     "LEVEL": 53
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 5,
+     "CELLS": 15,
+     "SKIP": 3,
+     "VOLUME": 94,
+     "XOVER": 100,
+     "SMOOTH": 20,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 58,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "FROZEN PEAS",
+  "bpm": 120,
+  "note": "Freeze with the right footswitch, sprinkled up an octave. B chimes, C chops, D spins.",
+  "slots": [
+   {
+    "effect": "Hold",
+    "values": {
+     "FREEZE": 0,
+     "FOOT": 1,
+     "LENGTH": 44,
+     "DENSITY": 58,
+     "GRAIN": 46,
+     "SPRAY": 88,
+     "REVERSE": 40,
+     "PITCH": 36,
+     "SPREAD": 100,
+     "DRY": 84,
+     "MIX": 84,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 44,
+     "LEVEL": 47
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 50,
+     "LEVEL": 53
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Cairo",
+    "values": {
+     "SPEED": 5,
+     "ATTACK": 4,
+     "DECAY": 44,
+     "SUSTAIN": 20,
+     "RELEASE": 30,
+     "CUTOFF": 72,
+     "RESO": 30,
+     "FILTER": 70,
+     "DRIVE": 16,
+     "SHAPE": 50,
+     "LIMIT": 100,
+     "MIX": 84,
+     "LEVEL": 98,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Spinner",
+    "values": {
+     "SPIN": 62,
+     "LEVEL": 53
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "BROKEN LIFT",
+  "bpm": 128,
+  "note": "Pitch falls through the floor in steps. B filters, C crushes, D stops on every landing.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 43
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Sideslip",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 1,
+     "GATE 3": 1,
+     "GATE 4": 1,
+     "GATE 5": 1,
+     "GATE 6": 0,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 1,
+     "GATE 11": 1,
+     "GATE 12": 1,
+     "GATE 13": 1,
+     "GATE 14": 1,
+     "GATE 15": 0,
+     "GATE 16": 1,
+     "PITCH 1": 24,
+     "PITCH 2": 24,
+     "PITCH 3": 22,
+     "PITCH 4": 24,
+     "PITCH 5": 19,
+     "PITCH 6": 24,
+     "PITCH 7": 17,
+     "PITCH 8": 24,
+     "PITCH 9": 24,
+     "PITCH 10": 12,
+     "PITCH 11": 24,
+     "PITCH 12": 19,
+     "PITCH 13": 24,
+     "PITCH 14": 17,
+     "PITCH 15": 14,
+     "PITCH 16": 12,
+     "SIZE 1": 5,
+     "SIZE 2": 5,
+     "SIZE 3": 8,
+     "SIZE 4": 5,
+     "SIZE 5": 8,
+     "SIZE 6": 5,
+     "SIZE 7": 10,
+     "SIZE 8": 5,
+     "SIZE 9": 5,
+     "SIZE 10": 12,
+     "SIZE 11": 5,
+     "SIZE 12": 8,
+     "SIZE 13": 5,
+     "SIZE 14": 8,
+     "SIZE 15": 10,
+     "SIZE 16": 14,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 3,
+     "MIX": 78,
+     "LEVEL": 67,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Breakdown",
+    "values": {
+     "GATE 1": 1,
+     "GATE 2": 1,
+     "GATE 3": 1,
+     "GATE 4": 1,
+     "GATE 5": 1,
+     "GATE 6": 1,
+     "GATE 7": 1,
+     "GATE 8": 1,
+     "GATE 9": 1,
+     "GATE 10": 1,
+     "GATE 11": 1,
+     "GATE 12": 1,
+     "GATE 13": 1,
+     "GATE 14": 1,
+     "GATE 15": 1,
+     "GATE 16": 1,
+     "CUT 1": 60,
+     "CUT 2": 52,
+     "CUT 3": 46,
+     "CUT 4": 40,
+     "CUT 5": 34,
+     "CUT 6": 30,
+     "CUT 7": 26,
+     "CUT 8": 22,
+     "CUT 9": 60,
+     "CUT 10": 50,
+     "CUT 11": 42,
+     "CUT 12": 36,
+     "CUT 13": 30,
+     "CUT 14": 26,
+     "CUT 15": 22,
+     "CUT 16": 18,
+     "RES 1": 6,
+     "RES 2": 6,
+     "RES 3": 7,
+     "RES 4": 7,
+     "RES 5": 8,
+     "RES 6": 8,
+     "RES 7": 9,
+     "RES 8": 9,
+     "RES 9": 6,
+     "RES 10": 7,
+     "RES 11": 8,
+     "RES 12": 9,
+     "RES 13": 10,
+     "RES 14": 11,
+     "RES 15": 11,
+     "RES 16": 12,
+     "RATE": 3,
+     "STEPS": 15,
+     "ORDER": 0,
+     "SWING": 0,
+     "TYPE": 0,
+     "GLIDE": 30,
+     "MIX": 100,
+     "LEVEL": 48,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 48,
+     "RATE": 30,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 42,
+     "LEVEL": 62
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 5,
+     "SHAPE": 5,
+     "CELLS": 7,
+     "SKIP": 1,
+     "VOLUME": 96,
+     "XOVER": 100,
+     "SMOOTH": 14,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 57,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "RUBBER ROOM",
+  "bpm": 120,
+  "note": "Every note bounces off tuned pipes. B flips the polarity, C stirs, D echoes off.",
+  "slots": [
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 8,
+     "CUTOFF": 42,
+     "RESO": 66,
+     "MORPH": 50,
+     "SPREAD": 30,
+     "ENV": 62,
+     "ATTACK": 8,
+     "RELEASE": 40,
+     "MIX": 66,
+     "LEVEL": 64
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 9,
+     "CUTOFF": 36,
+     "RESO": 70,
+     "MORPH": 50,
+     "SPREAD": 20,
+     "ENV": 36,
+     "ATTACK": 8,
+     "RELEASE": 44,
+     "MIX": 70,
+     "LEVEL": 63
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Whisk",
+    "values": {
+     "SWISH": 44,
+     "LEVEL": 52
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 50,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 48,
+     "LEVEL": 65
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 44,
+     "LEVEL": 48
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "GRAVEL PIT",
+  "bpm": 110,
+  "note": "Crushed, squeezed and loud. B chops, C pickles, D opens the pit.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 70,
+     "LEVEL": 44
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Kneader",
+    "values": {
+     "KNEAD": 60,
+     "LEVEL": 61,
+     "RETRIG": 0
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Mincer",
+    "values": {
+     "CHOP": 62,
+     "LEVEL": 63,
+     "RETRIG": 0
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Pickler",
+    "values": {
+     "BRINE": 54,
+     "LEVEL": 45
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 1,
+     "CUTOFF": 70,
+     "RESO": 44,
+     "MORPH": 50,
+     "SPREAD": 10,
+     "ENV": 60,
+     "ATTACK": 10,
+     "RELEASE": 50,
+     "MIX": 100,
+     "LEVEL": 30
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 40,
+     "LEVEL": 65
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "NIGHT BUS",
+  "bpm": 90,
+  "note": "Wet windows and slow lights. B adds a lead weight, C crackles, D slides by.",
+  "slots": [
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 3,
+     "MODE": 1,
+     "TIME": 55,
+     "DEPTH": 52,
+     "RATE": 26,
+     "FEEDBACK": 0,
+     "DRIFT": 60,
+     "WIDTH": 100,
+     "MIX": 50,
+     "LEVEL": 60
+    },
+    "scenes": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 44,
+     "LEVEL": 44
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Pickler",
+    "values": {
+     "BRINE": 62,
+     "LEVEL": 45
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 50,
+     "LEVEL": 61
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 56,
+     "LEVEL": 66
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 12,
+     "SHAPE": 9,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 50,
+     "XOVER": 100,
+     "SMOOTH": 60,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 9,
+     "FILTER": 30,
+     "CUTOFF": 84,
+     "RESO": 30,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 90,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 56,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TELEGRAPH",
+  "bpm": 128,
+  "note": "Gated code in stereo. B answers with echo, C stretches out, D hammers.",
+  "slots": [
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 2,
+     "SHAPE": 6,
+     "CELLS": 15,
+     "SKIP": 3,
+     "VOLUME": 98,
+     "XOVER": 100,
+     "SMOOTH": 14,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 0,
+     "FILTER": 50,
+     "CUTOFF": 90,
+     "RESO": 25,
+     "F TYPE": 0,
+     "P SHAPE": 5,
+     "PAN": 92,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 73,
+     "RETRIG": 1
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Cairo",
+    "values": {
+     "SPEED": 1,
+     "ATTACK": 2,
+     "DECAY": 34,
+     "SUSTAIN": 10,
+     "RELEASE": 22,
+     "CUTOFF": 76,
+     "RESO": 34,
+     "FILTER": 72,
+     "DRIVE": 34,
+     "SHAPE": 50,
+     "LIMIT": 100,
+     "MIX": 92,
+     "LEVEL": 100,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Tenderizer",
+    "values": {
+     "PUNCH": 54,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 72,
+     "LEVEL": 59
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Kettle",
+    "values": {
+     "STEAM": 44,
+     "LEVEL": 65
+    },
+    "scenes": [
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Corkscrew",
+    "values": {
+     "TWIST": 66,
+     "LEVEL": 46
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "name": "BLACK HOLE",
+  "bpm": 80,
+  "note": "The infinite one. B bends light, C tears it, D swallows the beat.",
+  "slots": [
+   {
+    "effect": "Grinder",
+    "values": {
+     "GRIT": 82,
+     "LEVEL": 42
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 70,
+     "RATE": 18,
+     "FEEDBACK": 30,
+     "DRIFT": 70,
+     "WIDTH": 100,
+     "MIX": 62,
+     "LEVEL": 60
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Cloud",
+    "values": {
+     "SIZE": 100,
+     "DECAY": 96,
+     "TONE": 46,
+     "LOWS": 62,
+     "HIGHS": 40,
+     "BUILD": 70,
+     "BALANCE": 70,
+     "DIFFUSE": 70,
+     "PREDELAY": 80,
+     "MOD": 62,
+     "MOD RATE": 50,
+     "SHIMMER": 30,
+     "PITCH A": 0,
+     "PITCH B": 4,
+     "A/B": 50,
+     "WIDTH": 100,
+     "FREEZE": 0,
+     "MIX": 78,
+     "LEVEL": 76
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Throb",
+    "values": {
+     "RATE": 13,
+     "SHAPE": 10,
+     "CELLS": 0,
+     "SKIP": 0,
+     "VOLUME": 94,
+     "XOVER": 100,
+     "SMOOTH": 50,
+     "SWING": 0,
+     "PHASE": 0,
+     "F SHAPE": 10,
+     "FILTER": 30,
+     "CUTOFF": 90,
+     "RESO": 30,
+     "F TYPE": 0,
+     "P SHAPE": 9,
+     "PAN": 50,
+     "TRIGGER": 0,
+     "SENS": 50,
+     "MIX": 100,
+     "LEVEL": 79,
+     "RETRIG": 1
+    },
+    "scenes": [
+     false,
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "name": "CLOSING TIME",
+  "bpm": 100,
+  "note": "One long goodbye. B lifts, C unravels, D fades into tape.",
+  "slots": [
+   {
+    "effect": "Toaster",
+    "values": {
+     "WARMTH": 40,
+     "LEVEL": 45
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Shape",
+    "values": {
+     "TYPE": 1,
+     "CUTOFF": 60,
+     "RESO": 34,
+     "MORPH": 50,
+     "SPREAD": 10,
+     "ENV": 66,
+     "ATTACK": 24,
+     "RELEASE": 62,
+     "MIX": 100,
+     "LEVEL": 40
+    },
+    "scenes": [
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Emulsifier",
+    "values": {
+     "BLEND": 58,
+     "LEVEL": 60
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Corkscrew",
+    "values": {
+     "TWIST": 58,
+     "LEVEL": 45
+    },
+    "scenes": [
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "Bloom",
+    "values": {
+     "VOICES": 2,
+     "MODE": 0,
+     "TIME": 55,
+     "DEPTH": 50,
+     "RATE": 30,
+     "FEEDBACK": 0,
+     "DRIFT": 30,
+     "WIDTH": 100,
+     "MIX": 46,
+     "LEVEL": 62
+    },
+    "scenes": [
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  ]
+ }
+]
